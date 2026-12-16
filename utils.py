@@ -1,4 +1,4 @@
-# Alunos: [NOMES] | Turma: [TURMA] | Data: [DATA]
+# Alunos: Virna Anjos, Airane Dias, Rebeca Tamara | Turma: 105039 | Data: 17/12/2026
 """Funções de entrada e validação utilizadas pelos dois módulos."""
 
 from datetime import datetime, date
