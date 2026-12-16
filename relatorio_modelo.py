@@ -1,4 +1,4 @@
-# Alunos: [NOMES] | Turma: [TURMA] | Data: [DATA]
+# Alunos: Virna Anjos, Rebeca Tamara, Airane Dias | Turma: 105039 | Data: 17/12/2026
 """Modelo compartilhado para gerar relatórios em TXT e JSON."""
 
 import json
