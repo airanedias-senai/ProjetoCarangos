@@ -1,4 +1,4 @@
-# Alunos: [NOMES] | Turma: [TURMA] | Data: [DATA]
+# Alunos: Airane Dias, Virna Anjos e Rebeca Tamara | Turma: 105039 - Desenvolvimento de Sistemas | Data: 17/12/2026
 """Configurações compartilhadas pelos Módulos 1 e 2 da Carangos S/A."""
 
 # Operação da fábrica
