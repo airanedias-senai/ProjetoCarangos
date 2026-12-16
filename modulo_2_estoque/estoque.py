@@ -1,4 +1,4 @@
-# Alunos: [NOMES] | Turma: [TURMA] | Data: 16/12/2026
+# Alunos: Virna Anjos, Airane Dias, Rebeca Tamara | Turma: 105039 | Data: 17/12/2026
 """Módulo 2 - cadastro, consulta e custos dos insumos."""
 from datetime import datetime
 import config
