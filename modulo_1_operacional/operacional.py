@@ -1,4 +1,4 @@
-# Alunos: [NOMES] | Turma: [TURMA] | Data: 16/12/2026
+# Alunos: Airane Dias, Virna Anjos e Rebeca Tamara | Turma: 105039 - Desenvolvimento de Sistemas | Data: 17/12/2026
 """Módulo 1 - controle da produção real."""
 import config, utils, relatorio_modelo
 
