@@ -12,7 +12,7 @@ def main():
         print("\\n========== Carangos S/A ==========")
         print("1 - Módulo 1: Operacional")
         print("2 - Módulo 2: Estoque")
-        print("3 - Executar Módulo 1 e depois Módulo 2")
+        print("3 - Executar")
         print("0 - Encerrar")
         opcao = input("Escolha uma opção: ").strip()
 
